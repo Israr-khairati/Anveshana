@@ -1,0 +1,5 @@
+# Allow image files
+<Files ~ "\\.(jpg|jpeg|png|gif)$">
+    Order allow,deny
+    Allow from all
+</Files>
